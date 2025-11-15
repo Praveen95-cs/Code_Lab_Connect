@@ -1,72 +1,68 @@
-CodeLab Connect — Collaborative Coding Platform for Academic Lab Environments
+# CodeLab Connect  
+A collaborative coding platform designed for structured programming lab sessions in academic environments.
 
-CodeLab Connect is a lightweight, real-time coding collaboration tool designed to support structured programming lab sessions. The platform removes the friction of traditional code-sharing methods and enables students and instructors to work more efficiently within a controlled learning environment.
+CodeLab Connect simplifies code sharing, enhances teacher visibility, and encourages genuine learning by minimizing copy-paste dependency. The platform provides an efficient workflow for students, instructors, and administrators during lab hours.
 
-The system emphasizes genuine learning by reducing copy-paste dependency, improving visibility for instructors, and simplifying communication inside the lab.
+---
 
-Purpose
+## Purpose
 
-The platform addresses common challenges observed during college programming labs:
+Programming lab sessions often suffer from fragmented communication, formatting issues when sharing code, and the widespread use of copy-paste shortcuts. Instructors face limited visibility into student progress and struggle to provide timely feedback.
 
-Difficulty sharing code quickly and cleanly
+CodeLab Connect addresses these challenges through a focused workflow that supports real-time collaboration without requiring user login.
 
-Loss of formatting when using messaging apps
+---
 
-Excessive reliance on copy-paste shortcuts
+## Core Features
 
-Limited teacher oversight during lab sessions
+### Student Workflow
+- Join lab rooms using a room code  
+- Write and submit code through an integrated editor  
+- Provide logic explanations with each submission  
+- Participate in peer discussions  
+- Access typing analytics (typed vs. pasted input)  
+- Benefit from temporary copy-paste restrictions during supervised sessions  
 
-Slow or fragmented feedback workflows
+### Teacher Workflow
+- Real-time dashboard of student activity  
+- Review submissions and explanations  
+- Provide structured feedback  
+- Approve, reject, or request revision of student logic  
+- Monitor typing behavior to identify potential issues  
+- Detect similarity across multiple submissions  
 
-CodeLab Connect centralizes these interactions into a focused, classroom-friendly interface.
+### Admin Controls
+- Moderation tools for editing, deleting, or reviewing flagged posts  
+- Activity logs for system oversight  
+- Management of rooms and lab sessions  
 
-Core Features
-Student Workflow
+---
 
-Join rooms using a unique room code
+## Design Overview
 
-Write and submit code using an integrated editor
+The UX architecture of CodeLab Connect is built on:
 
-Provide short logic explanations with each submission
+- User research across students, teachers, and lab assistants  
+- Defined information architecture separating all user roles  
+- Low-fidelity wireframes for testing navigation and flow  
+- High-fidelity UI optimized for clarity and speed  
+- A structure designed to minimize cognitive load during lab tasks  
 
-Participate in peer discussions within the room
+---
 
-View personal typing analytics (typed vs. pasted content)
+## Recommended Technology Stack
 
-Temporary copy-paste restrictions during supervised sessions
+**Frontend:** React, Next.js, or Flutter  
+**Backend:** Node.js, Express, or Firebase  
+**Database:** Firestore or MongoDB  
+**Real-Time Communication:** WebSockets or Firebase RTDB  
 
-Teacher Workflow
+---
 
-Access a real-time dashboard of student activity
+## Local Setup
 
-Review submitted code and explanations
-
-Provide concise feedback directly within the platform
-
-Approve, reject, or request revisions on submissions
-
-Monitor typing patterns and detect inactive or struggling students
-
-Identify potential plagiarism or repeated logic patterns
-
-Admin Controls
-
-Moderation panel for editing, deleting, or reviewing flagged posts
-
-Activity logs for tracking system-wide actions
-
-Management of rooms, sessions, and platform settings
-
-Design Overview
-
-The application follows a structured UX approach:
-
-User research conducted with students, teachers, and lab assistants
-
-Comprehensive information architecture defining all user flows
-
-Low-fidelity wireframes to validate navigation and interaction models
-
-High-fidelity UI with emphasis on clarity, speed, and accessibility
-
-System designed for minimal cognitive load and quick transitions during lab environments
+```bash
+git clone https://github.com/<username>/codelab-connect.git
+cd codelab-connect
+npm install
+npm start
