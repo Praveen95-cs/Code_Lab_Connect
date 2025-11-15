@@ -58,11 +58,3 @@ The UX architecture of CodeLab Connect is built on:
 **Real-Time Communication:** WebSockets or Firebase RTDB  
 
 ---
-
-## Local Setup
-
-```bash
-git clone https://github.com/<username>/codelab-connect.git
-cd codelab-connect
-npm install
-npm start
